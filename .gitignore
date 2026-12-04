@@ -1,0 +1,18 @@
+# Large raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Local Excel workbooks
+excel/local/
+
+# Local configuration
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
